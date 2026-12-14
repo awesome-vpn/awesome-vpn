@@ -18,6 +18,32 @@ proxies:
     public-key: 8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To
     short-id: a3a578ab
   client-fingerprint: chrome
+- name: 🇺🇸 United States/Redondo Beach [GH:barry-far/V2ray-config]
+  type: vless
+  server: 38.145.220.193
+  port: 443
+  uuid: 07a4351f-f5c8-4739-b70a-f76c08c9c9a0
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.cloudflare.com
+  reality-opts:
+    public-key: vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY
+    short-id: 446efed1ff571486
+  client-fingerprint: chrome
+- name: 🇬🇧 United Kingdom [TG]
+  type: vless
+  server: 82.148.230.250
+  port: 443
+  uuid: bc912911-ebd1-4df7-85aa-8173ff03637c
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.apple.com
+  reality-opts:
+    public-key: sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg
+    short-id: 34d522eb873ccc55
+  client-fingerprint: chrome
 - name: 🇺🇸 United States/Los Angeles [GH:ripaojiedian/freenode]
   type: vless
   server: 172.235.51.71
@@ -35,96 +61,113 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇯🇵 Japan [GH:SoliSpirit/v2ray-configs]
-  type: vless
-  server: 103.137.215.121
-  port: 443
-  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: www.apple.com
-  reality-opts:
-    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
-    short-id: 9de0781494911ff3
-  client-fingerprint: chrome
 - name: '🇺🇸 United States/Los Angeles [GH:ripaojiedian/freenode] #2'
   type: vless
-  server: 172.233.129.172
+  server: 172.235.32.253
   port: 443
-  uuid: 40a4b915-5e6f-4316-9bb1-e899f30608e3
+  uuid: 62fe4c8e-2620-478c-9c39-3d4e12848ff4
   udp: true
   tls: true
   servername: itunes.apple.com
   reality-opts:
-    public-key: LWfC_chpo4uDtzJ9VVnuTcf6zTzWKx-LCJAE2Ltl7h4
-    short-id: 5818adc3
+    public-key: r__vI0YVD9j6Fttsb4aZ0TwvUggV493v6GILKXWIZwA
+    short-id: ac184496
   client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇺🇸 United States/Los Angeles [TG]
+- name: 🇺🇸 United States/New York [GH:SoliSpirit/v2ray-configs]
   type: vless
-  server: 195.123.240.65
+  server: 38.125.120.177
   port: 443
-  uuid: ce18d0eb-5c71-41f9-96e5-1632e22456e4
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: www.cloudflare.com
-  reality-opts:
-    public-key: StPbcmBuzpuYUfa4oZ5SI3Bq1OSF_-oU1vp2AcyvQVE
-    short-id: 19296c9f1bf9c7b1
-  client-fingerprint: firefox
-- name: 🇺🇸 United States/Chicago [GH:MatinGhanbari/v2ray-conf]
-  type: vless
-  server: 67.220.73.204
-  port: 16016
-  uuid: 814bd064-544d-4255-a070-5705c03f6da9
+  uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
   udp: true
   flow: xtls-rprx-vision
   tls: true
   servername: www.apple.com
   reality-opts:
-    public-key: k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0
-    short-id: 48050fab
+    public-key: LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8
+    short-id: 472c65f5eb2cec18
   client-fingerprint: chrome
-- name: 🇺🇸 United States/San Jose [GH:Mahdi0024/ProxyCollector]
-  type: hysteria2
-  server: 173.249.207.119
-  port: 443
-  password: eed27b90bb03e8109a86930a70a718b9d4c04cabcc0bf1a4
+- name: 🇺🇸 United States/Los Angeles [GH:MatinGhanbari/v2ray-conf]
+  type: vless
+  server: 176.122.158.11
+  port: 2087
+  uuid: 154c54e0-028d-4c8a-9512-7ad1588cce2a
   udp: true
-  sni: cfg.summerleaf.me
-- name: 🇳🇱 The Netherlands/Rozendaal [GH:SoliSpirit/v2ray-configs]
-  type: ss
-  server: 109.201.152.181
-  port: 443
-  password: shadowsocks
-  cipher: aes-128-cfb
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.cloudflare.com
+  reality-opts:
+    public-key: dV6-Xn1FCpiYvbJ1o79HjMr0IJg29xacSQcaD4jeKAM
+    short-id: f8d85e1a92219c3c
+  client-fingerprint: chrome
+- name: 🇺🇸 United States/Atlanta [GH:MatinGhanbari/v2ray-conf]
+  type: vless
+  server: 38.83.114.83
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
-- name: 🇳🇱 The Netherlands/Amsterdam [GH:SoliSpirit/v2ray-configs]
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: chrome
+- name: 🇺🇸 United States/Chicago [GH:SoliSpirit/v2ray-configs]
   type: ss
-  server: 108.181.124.226
+  server: 67.220.73.247
   port: 443
-  password: 6daLqV3AjUb3
+  password: DGjtV63aPW3E
   cipher: chacha20-ietf-poly1305
   udp: true
-- name: 🇬🇧 United Kingdom/City of London [TG]
+- name: 🇺🇸 United States/Reston [GH:SoliSpirit/v2ray-configs]
   type: ss
-  server: 18.175.244.39
+  server: 15.204.247.244
   port: 443
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-  cipher: 2022-blake3-chacha20-poly1305
-  udp: true
-- name: 🇯🇵 Japan/Tokyo [GH:SoliSpirit/v2ray-configs]
-  type: ss
-  server: 84.247.155.196
-  port: 443
-  password: 3eOFeNssde7PYYMv
+  password: pKEW8JPByTVTLtM
   cipher: aes-256-gcm
+  udp: true
+- name: '🇺🇸 United States/New York [GH:SoliSpirit/v2ray-configs] #2'
+  type: ss
+  server: 38.99.82.34
+  port: 443
+  password: TyWIy6paiFUX
+  cipher: chacha20-ietf-poly1305
+  udp: true
+- name: 🇺🇸 United States/San Jose [GH:barry-far/V2ray-config]
+  type: tuic
+  server: quick2.634570.xyz
+  port: 33556
+  uuid: 4aa8b639-21ab-45df-acf3-1b9f9a605e35
+  password: alvin9999.com
+  udp: true
+  congestion-controller: bbr
+  alpn:
+  - h3
+- name: 🇺🇸 United States/Dallas [GH:SoliSpirit/v2ray-configs]
+  type: ss
+  server: 108.181.88.2
+  port: 443
+  password: 6yzcGxLalx0T
+  cipher: chacha20-ietf-poly1305
+  udp: true
+- name: 🇨🇦 Canada/Montreal [GH:SoliSpirit/v2ray-configs]
+  type: ss
+  server: 134.195.198.163
+  port: 443
+  password: PmCqK98WqhSC
+  cipher: chacha20-ietf-poly1305
+  udp: true
+- name: 🇮🇪 Ireland/Dublin [GH:SoliSpirit/v2ray-configs]
+  type: ss
+  server: 54.246.13.192
+  port: 443
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  cipher: 2022-blake3-chacha20-poly1305
   udp: true
 proxy-groups:
 - name: PROXY
@@ -133,30 +176,38 @@ proxy-groups:
   - Auto
   - DIRECT
   - 🇮🇱 Israel/Ashdod [GH:SoliSpirit/v2ray-configs]
+  - 🇺🇸 United States/Redondo Beach [GH:barry-far/V2ray-config]
+  - 🇬🇧 United Kingdom [TG]
   - 🇺🇸 United States/Los Angeles [GH:ripaojiedian/freenode]
-  - 🇯🇵 Japan [GH:SoliSpirit/v2ray-configs]
   - '🇺🇸 United States/Los Angeles [GH:ripaojiedian/freenode] #2'
-  - 🇺🇸 United States/Los Angeles [TG]
-  - 🇺🇸 United States/Chicago [GH:MatinGhanbari/v2ray-conf]
-  - 🇺🇸 United States/San Jose [GH:Mahdi0024/ProxyCollector]
-  - 🇳🇱 The Netherlands/Rozendaal [GH:SoliSpirit/v2ray-configs]
-  - 🇳🇱 The Netherlands/Amsterdam [GH:SoliSpirit/v2ray-configs]
-  - 🇬🇧 United Kingdom/City of London [TG]
-  - 🇯🇵 Japan/Tokyo [GH:SoliSpirit/v2ray-configs]
+  - 🇺🇸 United States/New York [GH:SoliSpirit/v2ray-configs]
+  - 🇺🇸 United States/Los Angeles [GH:MatinGhanbari/v2ray-conf]
+  - 🇺🇸 United States/Atlanta [GH:MatinGhanbari/v2ray-conf]
+  - 🇺🇸 United States/Chicago [GH:SoliSpirit/v2ray-configs]
+  - 🇺🇸 United States/Reston [GH:SoliSpirit/v2ray-configs]
+  - '🇺🇸 United States/New York [GH:SoliSpirit/v2ray-configs] #2'
+  - 🇺🇸 United States/San Jose [GH:barry-far/V2ray-config]
+  - 🇺🇸 United States/Dallas [GH:SoliSpirit/v2ray-configs]
+  - 🇨🇦 Canada/Montreal [GH:SoliSpirit/v2ray-configs]
+  - 🇮🇪 Ireland/Dublin [GH:SoliSpirit/v2ray-configs]
 - name: Auto
   type: url-test
   proxies:
   - 🇮🇱 Israel/Ashdod [GH:SoliSpirit/v2ray-configs]
+  - 🇺🇸 United States/Redondo Beach [GH:barry-far/V2ray-config]
+  - 🇬🇧 United Kingdom [TG]
   - 🇺🇸 United States/Los Angeles [GH:ripaojiedian/freenode]
-  - 🇯🇵 Japan [GH:SoliSpirit/v2ray-configs]
   - '🇺🇸 United States/Los Angeles [GH:ripaojiedian/freenode] #2'
-  - 🇺🇸 United States/Los Angeles [TG]
-  - 🇺🇸 United States/Chicago [GH:MatinGhanbari/v2ray-conf]
-  - 🇺🇸 United States/San Jose [GH:Mahdi0024/ProxyCollector]
-  - 🇳🇱 The Netherlands/Rozendaal [GH:SoliSpirit/v2ray-configs]
-  - 🇳🇱 The Netherlands/Amsterdam [GH:SoliSpirit/v2ray-configs]
-  - 🇬🇧 United Kingdom/City of London [TG]
-  - 🇯🇵 Japan/Tokyo [GH:SoliSpirit/v2ray-configs]
+  - 🇺🇸 United States/New York [GH:SoliSpirit/v2ray-configs]
+  - 🇺🇸 United States/Los Angeles [GH:MatinGhanbari/v2ray-conf]
+  - 🇺🇸 United States/Atlanta [GH:MatinGhanbari/v2ray-conf]
+  - 🇺🇸 United States/Chicago [GH:SoliSpirit/v2ray-configs]
+  - 🇺🇸 United States/Reston [GH:SoliSpirit/v2ray-configs]
+  - '🇺🇸 United States/New York [GH:SoliSpirit/v2ray-configs] #2'
+  - 🇺🇸 United States/San Jose [GH:barry-far/V2ray-config]
+  - 🇺🇸 United States/Dallas [GH:SoliSpirit/v2ray-configs]
+  - 🇨🇦 Canada/Montreal [GH:SoliSpirit/v2ray-configs]
+  - 🇮🇪 Ireland/Dublin [GH:SoliSpirit/v2ray-configs]
   url: https://www.google.com/generate_204
   interval: 300
   tolerance: 50
