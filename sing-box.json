@@ -1,6 +1,28 @@
 {
   "outbounds": [
     {
+      "tag": "United States [GH:SoliSpirit/v2ray-configs]",
+      "type": "vless",
+      "server": "47.253.226.114",
+      "server_port": 443,
+      "uuid": "055a1ce8-2a16-4a0d-a2c2-22826c9b2413",
+      "packet_encoding": "xudp",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "www.cloudflare.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
       "tag": "United States/Redondo Beach [GH:barry-far/V2ray-config]",
       "type": "vless",
       "server": "38.145.220.193",
@@ -40,37 +62,30 @@
           "short_id": "c39cc7310a"
         },
         "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
+          "enabled": true
         }
       }
     },
     {
-      "tag": "United States/Los Angeles [GH:ripaojiedian/freenode]",
+      "tag": "United States/New York [GH:SoliSpirit/v2ray-configs]",
       "type": "vless",
-      "server": "172.235.51.71",
+      "server": "38.125.120.177",
       "server_port": 443,
-      "uuid": "3c17ead6-201a-4fba-8246-6327b911a1be",
+      "uuid": "58c71bfc-ec29-4b4a-b255-b32d9bc4b125",
       "packet_encoding": "xudp",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
         "insecure": false,
-        "server_name": "itunes.apple.com",
+        "server_name": "www.apple.com",
         "reality": {
           "enabled": true,
-          "public_key": "rzeXNEmuocvPVMnmettRsJbHQGjQGaZoH7jNw_3GUD8",
-          "short_id": "4bf84b30"
+          "public_key": "LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8",
+          "short_id": "472c65f5eb2cec18"
         },
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/ws",
-        "headers": {
-          "Host": "itunes.apple.com"
         }
       }
     },
@@ -93,43 +108,77 @@
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         }
       }
     },
     {
-      "tag": "The Netherlands/Amsterdam [GH:4n0nymou3/multi-proxy-co]",
-      "type": "hysteria2",
-      "server": "146.103.102.187",
+      "tag": "United States/Los Angeles [GH:ripaojiedian/freenode]",
+      "type": "vless",
+      "server": "172.233.129.172",
       "server_port": 443,
-      "password": "9acefc01-f649-42f8-a09e-9d62414f140b",
-      "up_mbps": 10,
-      "down_mbps": 100,
+      "uuid": "40a4b915-5e6f-4316-9bb1-e899f30608e3",
+      "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
-        "server_name": "docs.blog-forme.ru",
         "insecure": false,
-        "alpn": [
-          "h3"
-        ]
+        "server_name": "itunes.apple.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "LWfC_chpo4uDtzJ9VVnuTcf6zTzWKx-LCJAE2Ltl7h4",
+          "short_id": "5818adc3"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/ws",
+        "headers": {
+          "Host": "itunes.apple.com"
+        }
       }
     },
     {
-      "tag": "United States/Dallas [GH:Pawdroid/Free-servers]",
+      "tag": "United States/St Louis [GH:barry-far/V2ray-config]",
       "type": "vless",
-      "server": "173.232.182.151",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "server": "207.244.243.12",
+      "server_port": 443,
+      "uuid": "a33f9fb8-51bb-46d0-8d3a-6b54fdc15943",
       "packet_encoding": "xudp",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
         "insecure": false,
-        "server_name": "cloudflare.com",
+        "server_name": "www.cloudflare.com",
         "reality": {
           "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
+          "public_key": "7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg",
+          "short_id": "d5f348390b201e86"
+        },
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "United States/North Bergen [TG]",
+      "type": "vless",
+      "server": "159.89.87.21",
+      "server_port": 28190,
+      "uuid": "14c80e0e-f7ce-4991-94fc-99a1db4a9b1e",
+      "packet_encoding": "xudp",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "aws.amazon.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno"
         },
         "utls": {
           "enabled": true,
@@ -156,7 +205,7 @@
         },
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         }
       }
     },
@@ -184,78 +233,9 @@
       }
     },
     {
-      "tag": "United States/Denver [GH:Pawdroid/Free-servers]",
+      "tag": "United States/Houston [TG]",
       "type": "vless",
-      "server": "76.9.109.79",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "packet_encoding": "xudp",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "cloudflare.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        }
-      }
-    },
-    {
-      "tag": "The Netherlands/Amsterdam [GH:MatinGhanbari/v2ray-conf]",
-      "type": "vless",
-      "server": "95.155.131.88",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "packet_encoding": "xudp",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "cloudflare.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "Ukraine [GH:MatinGhanbari/v2ray-conf]",
-      "type": "vless",
-      "server": "185.164.175.88",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "packet_encoding": "xudp",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "cloudflare.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        }
-      }
-    },
-    {
-      "tag": "Iceland/Reykjavik [GH:MatinGhanbari/v2ray-conf]",
-      "type": "vless",
-      "server": "158.173.199.7",
+      "server": "92.113.194.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "packet_encoding": "xudp",
@@ -275,9 +255,9 @@
       }
     },
     {
-      "tag": "Germany/Frankfurt am Main [TG]",
+      "tag": "United States/Dallas [TG] #2",
       "type": "vless",
-      "server": "64.204.147.241",
+      "server": "173.232.182.160",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "packet_encoding": "xudp",
@@ -298,9 +278,9 @@
       }
     },
     {
-      "tag": "Ukraine [TG]",
+      "tag": "United States/Dallas [TG] #3",
       "type": "vless",
-      "server": "185.164.175.143",
+      "server": "173.232.182.142",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "packet_encoding": "xudp",
@@ -321,78 +301,9 @@
       }
     },
     {
-      "tag": "Ireland/Dublin [TG]",
+      "tag": "United States/Denver [TG]",
       "type": "vless",
-      "server": "185.204.92.7",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "packet_encoding": "xudp",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "cloudflare.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "United Kingdom [GH:MatinGhanbari/v2ray-conf]",
-      "type": "vless",
-      "server": "82.110.60.106",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "packet_encoding": "xudp",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "cloudflare.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "United Kingdom [TG]",
-      "type": "vless",
-      "server": "82.153.62.179",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "packet_encoding": "xudp",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "cloudflare.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "Switzerland/Zurich [TG]",
-      "type": "vless",
-      "server": "178.83.209.106",
+      "server": "76.9.109.52",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "packet_encoding": "xudp",
@@ -413,9 +324,9 @@
       }
     },
     {
-      "tag": "Italy/Milan [GH:ermaozi/get_subscribe]",
+      "tag": "United States/Chicago [TG]",
       "type": "vless",
-      "server": "202.50.253.16",
+      "server": "38.128.66.160",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "packet_encoding": "xudp",
@@ -430,112 +341,84 @@
           "short_id": "d4b7e8c1a9f2b3e5"
         },
         "utls": {
-          "enabled": true,
-          "fingerprint": "random"
+          "enabled": true
         }
       }
     },
     {
-      "tag": "Germany/Frankfurt am Main [GH:ermaozi/get_subscribe]",
+      "tag": "United States/San Francisco [GH:MatinGhanbari/v2ray-conf]",
       "type": "vless",
-      "server": "151.242.31.115",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "server": "cdn1.salamfox.ir",
+      "server_port": 443,
+      "uuid": "5eae7479-a9e0-46e7-af35-0bf270fcf92b",
       "packet_encoding": "xudp",
-      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
         "insecure": false,
-        "server_name": "cloudflare.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        },
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
+        "server_name": "cdn1.salamfox.ir"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/5eae7479-a9e0-46e7-af35-0bf270fcf92b",
+        "headers": {
+          "Host": "cdn1.salamfox.ir"
         }
       }
     },
     {
       "tag": "United States/San Francisco [TG]",
       "type": "vless",
-      "server": "104.17.3.81",
+      "server": "www.getlucky.com",
       "server_port": 443,
-      "uuid": "fc60147e-76b8-4bc5-b691-90b2da79e3d2",
+      "uuid": "7b102311-43fd-4e8f-877e-8090623c101d",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
         "insecure": false,
-        "server_name": "nautica-cff.kloningstrife002.workers.dev"
+        "server_name": "vp60.cc.cd"
       },
       "transport": {
         "type": "ws",
-        "path": "/138.2.74.219-28616",
+        "path": "/Telegram🇨🇳+@WangCai2",
         "headers": {
-          "Host": "nautica-cff.kloningstrife002.workers.dev"
+          "Host": "vp60.cc.cd"
         }
       }
     },
     {
-      "tag": "United States/San Francisco [TG] #2",
-      "type": "vless",
-      "server": "172.67.160.192",
-      "server_port": 443,
-      "uuid": "2bcfbfba-b446-4ad5-93ad-72af9e008f61",
-      "packet_encoding": "xudp",
+      "tag": "United States/San Jose [GH:barry-far/V2ray-config]",
+      "type": "tuic",
+      "server": "198.247.70.193",
+      "server_port": 33556,
+      "uuid": "4aa8b639-21ab-45df-acf3-1b9f9a605e35",
+      "password": "alvin9999.com",
+      "congestion_control": "bbr",
+      "udp_relay_mode": "native",
+      "zero_rtt_handshake": false,
+      "heartbeat": "10s",
       "tls": {
         "enabled": true,
+        "alpn": [
+          "h3"
+        ],
         "insecure": false,
-        "server_name": "nuclear.us.kg"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/free/103.101.153.32:443",
-        "headers": {
-          "Host": "nuclear.us.kg"
-        }
+        "server_name": "quick2.634570.xyz"
       }
     },
     {
-      "tag": "United States/San Francisco [TG] #3",
-      "type": "vless",
-      "server": "172.66.47.45",
-      "server_port": 443,
-      "uuid": "e56059f1-5a1a-4d0a-a2d0-58ecb4eb2f3f",
-      "packet_encoding": "xudp",
+      "tag": "United States/Los Angeles [GH:ermaozi/get_subscribe]",
+      "type": "hysteria2",
+      "server": "179.254.94.184",
+      "server_port": 8443,
+      "password": "0b396097d052915ef304b40d2bda6a2d",
+      "up_mbps": 10,
+      "down_mbps": 100,
       "tls": {
         "enabled": true,
-        "insecure": false,
-        "server_name": "EZAcCESS-pROjECt-F62c30.PAGES.dEv"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/eyJqdW5rIjoiZWlPODVjTnhnaSIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=",
-        "headers": {
-          "Host": "ezaccess-project-f62c30.pages.dev"
-        }
-      }
-    },
-    {
-      "tag": "United States/San Francisco [TG] #4",
-      "type": "vless",
-      "server": "172.67.208.235",
-      "server_port": 2096,
-      "uuid": "b9ede7a5-5b4b-4aee-ac37-2c307e587e47",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "courses.mftplus.qzz.io"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/eyJqdW5rIjoidVkzQm1ROUg4dyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=",
-        "headers": {
-          "Host": "courses.mftplus.qzz.io"
-        }
+        "insecure": true,
+        "alpn": [
+          "h3"
+        ]
       }
     },
     {
@@ -559,230 +442,72 @@
       }
     },
     {
-      "tag": "United States/Chicago [GH:barry-far/V2ray-config]",
-      "type": "shadowsocks",
-      "server": "67.220.73.247",
+      "tag": "United States/Phoenix [GH:ermaozi/get_subscribe]",
+      "type": "hysteria2",
+      "server": "129.153.220.80",
       "server_port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "DGjtV63aPW3E"
-    },
-    {
-      "tag": "United Kingdom/Manchester [GH:barry-far/V2ray-config]",
-      "type": "shadowsocks",
-      "server": "141.98.101.181",
-      "server_port": 443,
-      "method": "aes-128-gcm",
-      "password": "shadowsocks"
-    },
-    {
-      "tag": "United States/San Jose [GH:barry-far/V2ray-config]",
-      "type": "tuic",
-      "server": "198.247.70.193",
-      "server_port": 33556,
-      "uuid": "4aa8b639-21ab-45df-acf3-1b9f9a605e35",
-      "password": "alvin9999.com",
-      "congestion_control": "bbr",
-      "udp_relay_mode": "native",
-      "zero_rtt_handshake": false,
-      "heartbeat": "10s",
+      "password": "a1af96a453698e684a4837a5112cb1b2",
+      "up_mbps": 10,
+      "down_mbps": 100,
       "tls": {
         "enabled": true,
+        "insecure": true,
         "alpn": [
           "h3"
-        ],
-        "insecure": true,
-        "server_name": "quick2.634570.xyz"
+        ]
       }
     },
     {
-      "tag": "United Kingdom [GH:barry-far/V2ray-config]",
+      "tag": "The Netherlands/Amsterdam [TG]",
       "type": "shadowsocks",
-      "server": "82.38.31.165",
+      "server": "108.181.122.170",
       "server_port": 443,
       "method": "chacha20-ietf-poly1305",
-      "password": "oZIoA69Q8yhcQV8ka3Pa3A"
+      "password": "CJmTCCx7Ltud"
     },
     {
-      "tag": "United Kingdom [GH:barry-far/V2ray-config] #2",
+      "tag": "United States/Phoenix [GH:SoliSpirit/v2ray-configs]",
       "type": "shadowsocks",
-      "server": "82.38.31.162",
-      "server_port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "oZIoA69Q8yhcQV8ka3Pa3A"
-    },
-    {
-      "tag": "United States/San Francisco [TG] #5",
-      "type": "vless",
-      "server": "104.26.13.31",
-      "server_port": 8080,
-      "uuid": "3e06b1db-2efb-446e-ba2d-68850dfd2f9d",
-      "packet_encoding": "xudp",
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "bdfba-cool-tree-b580.v8fz4kbv.workers.dev"
-        }
-      }
-    },
-    {
-      "tag": "United Kingdom/Manchester [GH:barry-far/V2ray-config] #2",
-      "type": "shadowsocks",
-      "server": "141.98.101.182",
+      "server": "173.244.56.9",
       "server_port": 443,
       "method": "aes-128-gcm",
       "password": "shadowsocks"
-    },
-    {
-      "tag": "Spain/Barcelona [GH:SoliSpirit/v2ray-configs]",
-      "type": "shadowsocks",
-      "server": "108.181.121.170",
-      "server_port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "qItG8SueYQcP"
-    },
-    {
-      "tag": "United Kingdom/Manchester [GH:barry-far/V2ray-config] #3",
-      "type": "shadowsocks",
-      "server": "141.98.101.178",
-      "server_port": 443,
-      "method": "aes-128-gcm",
-      "password": "shadowsocks"
-    },
-    {
-      "tag": "United States/Phoenix [GH:barry-far/V2ray-config]",
-      "type": "shadowsocks",
-      "server": "173.244.56.6",
-      "server_port": 443,
-      "method": "aes-128-gcm",
-      "password": "shadowsocks"
-    },
-    {
-      "tag": "United States/San Francisco [GH:Pawdroid/Free-servers]",
-      "type": "vless",
-      "server": "172.66.170.172",
-      "server_port": 80,
-      "uuid": "e081da45-9fae-4687-9376-f9a6a0dbbe83",
-      "packet_encoding": "xudp",
-      "transport": {
-        "type": "ws",
-        "path": "/id-amz",
-        "headers": {
-          "Host": "e33xr.qzz.io"
-        }
-      }
-    },
-    {
-      "tag": "Ireland/Dublin [GH:SoliSpirit/v2ray-configs]",
-      "type": "shadowsocks",
-      "server": "3.250.78.235",
-      "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "0COL6OP/TQ4tD6c/hmrbec7Q61gODOEq6QnW9mrgSK4="
-    },
-    {
-      "tag": "Ireland/Dublin [GH:SoliSpirit/v2ray-configs] #2",
-      "type": "shadowsocks",
-      "server": "54.247.42.13",
-      "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "7HstuAK3+nvYIrIEPhfqX4XZ/dZg1+jpegsA44CYfMI="
-    },
-    {
-      "tag": "Ireland/Dublin [GH:SoliSpirit/v2ray-configs] #3",
-      "type": "shadowsocks",
-      "server": "52.50.10.40",
-      "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "i7/u16yN+pketXIC8pnutCkMp7KT/ZNhXv3njQUu9xM="
-    },
-    {
-      "tag": "Ireland/Dublin [GH:SoliSpirit/v2ray-configs] #4",
-      "type": "shadowsocks",
-      "server": "3.251.67.135",
-      "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "W8kjzr5KlAMRyhNr7ouqoSucPGu/vqHzLupN0alb0H4="
-    },
-    {
-      "tag": "Ireland/Dublin [GH:SoliSpirit/v2ray-configs] #5",
-      "type": "shadowsocks",
-      "server": "63.33.189.80",
-      "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "kK4iTBF9SUDtvcm0HEneotBqAfF38wj6QR1Jdoj+4y8="
-    },
-    {
-      "tag": "Ireland/Dublin [GH:barry-far/V2ray-config]",
-      "type": "shadowsocks",
-      "server": "3.250.41.2",
-      "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "bd5OwiUVtzDEjKg67z+PL2g/tz8kZlV7/PugydbKuEA="
-    },
-    {
-      "tag": "France/Paris [GH:SoliSpirit/v2ray-configs]",
-      "type": "shadowsocks",
-      "server": "13.38.82.101",
-      "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
     },
     {
       "tag": "Germany/Frankfurt am Main [GH:SoliSpirit/v2ray-configs]",
       "type": "shadowsocks",
-      "server": "18.195.49.174",
+      "server": "139.162.158.227",
       "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+      "method": "xchacha20-ietf-poly1305",
+      "password": "begdxaan2sdodzio"
     },
     {
       "type": "urltest",
       "tag": "Auto",
       "outbounds": [
+        "United States [GH:SoliSpirit/v2ray-configs]",
         "United States/Redondo Beach [GH:barry-far/V2ray-config]",
         "United States/New York [GH:barry-far/V2ray-config]",
-        "United States/Los Angeles [GH:ripaojiedian/freenode]",
+        "United States/New York [GH:SoliSpirit/v2ray-configs]",
         "United States/Chicago [GH:SoliSpirit/v2ray-configs]",
-        "The Netherlands/Amsterdam [GH:4n0nymou3/multi-proxy-co]",
-        "United States/Dallas [GH:Pawdroid/Free-servers]",
+        "United States/Los Angeles [GH:ripaojiedian/freenode]",
+        "United States/St Louis [GH:barry-far/V2ray-config]",
+        "United States/North Bergen [TG]",
         "United States/Dallas [TG]",
         "Canada/Toronto [TG]",
-        "United States/Denver [GH:Pawdroid/Free-servers]",
-        "The Netherlands/Amsterdam [GH:MatinGhanbari/v2ray-conf]",
-        "Ukraine [GH:MatinGhanbari/v2ray-conf]",
-        "Iceland/Reykjavik [GH:MatinGhanbari/v2ray-conf]",
-        "Germany/Frankfurt am Main [TG]",
-        "Ukraine [TG]",
-        "Ireland/Dublin [TG]",
-        "United Kingdom [GH:MatinGhanbari/v2ray-conf]",
-        "United Kingdom [TG]",
-        "Switzerland/Zurich [TG]",
-        "Italy/Milan [GH:ermaozi/get_subscribe]",
-        "Germany/Frankfurt am Main [GH:ermaozi/get_subscribe]",
+        "United States/Houston [TG]",
+        "United States/Dallas [TG] #2",
+        "United States/Dallas [TG] #3",
+        "United States/Denver [TG]",
+        "United States/Chicago [TG]",
+        "United States/San Francisco [GH:MatinGhanbari/v2ray-conf]",
         "United States/San Francisco [TG]",
-        "United States/San Francisco [TG] #2",
-        "United States/San Francisco [TG] #3",
-        "United States/San Francisco [TG] #4",
-        "United States/Los Angeles [GH:barry-far/V2ray-config]",
-        "United States/Chicago [GH:barry-far/V2ray-config]",
-        "United Kingdom/Manchester [GH:barry-far/V2ray-config]",
         "United States/San Jose [GH:barry-far/V2ray-config]",
-        "United Kingdom [GH:barry-far/V2ray-config]",
-        "United Kingdom [GH:barry-far/V2ray-config] #2",
-        "United States/San Francisco [TG] #5",
-        "United Kingdom/Manchester [GH:barry-far/V2ray-config] #2",
-        "Spain/Barcelona [GH:SoliSpirit/v2ray-configs]",
-        "United Kingdom/Manchester [GH:barry-far/V2ray-config] #3",
-        "United States/Phoenix [GH:barry-far/V2ray-config]",
-        "United States/San Francisco [GH:Pawdroid/Free-servers]",
-        "Ireland/Dublin [GH:SoliSpirit/v2ray-configs]",
-        "Ireland/Dublin [GH:SoliSpirit/v2ray-configs] #2",
-        "Ireland/Dublin [GH:SoliSpirit/v2ray-configs] #3",
-        "Ireland/Dublin [GH:SoliSpirit/v2ray-configs] #4",
-        "Ireland/Dublin [GH:SoliSpirit/v2ray-configs] #5",
-        "Ireland/Dublin [GH:barry-far/V2ray-config]",
-        "France/Paris [GH:SoliSpirit/v2ray-configs]",
+        "United States/Los Angeles [GH:ermaozi/get_subscribe]",
+        "United States/Los Angeles [GH:barry-far/V2ray-config]",
+        "United States/Phoenix [GH:ermaozi/get_subscribe]",
+        "The Netherlands/Amsterdam [TG]",
+        "United States/Phoenix [GH:SoliSpirit/v2ray-configs]",
         "Germany/Frankfurt am Main [GH:SoliSpirit/v2ray-configs]"
       ],
       "url": "https://www.google.com/generate_204",
