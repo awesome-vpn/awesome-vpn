@@ -101,6 +101,13 @@ Possible reasons:
 **"Connected but no internet"**
 → The node might be dead. Click "Update" to get fresh nodes, or try another server.
 
+**"Every node times out"**
+1. Update the subscription so the client has the latest node list.
+2. Confirm that the imported format matches the client: Clash YAML for Clash, Sing-box JSON for sing-box/NekoBox, and Base64 for v2rayN/v2rayNG.
+3. Open the subscription URL itself in a browser. If it does not load, switch to the jsDelivr mirror or another network before troubleshooting individual nodes.
+4. Disable another active VPN/proxy or TUN session, which can conflict with the client's routing.
+5. Try a different network and several servers/protocols. Public nodes can be reachable in one network and blocked in another, and a timeout alone does not show whether the subscription itself is invalid.
+
 **"Slow speed"**
 → Public nodes are shared by many users. Try different servers until you find a fast one.
 
