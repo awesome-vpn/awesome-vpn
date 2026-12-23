@@ -104,6 +104,9 @@ Possible reasons:
 **"Slow speed"**
 → Public nodes are shared by many users. Try different servers until you find a fast one.
 
+**"Connected, but is my traffic really going through the node?"**
+→ With the client connected, open a [DNS leak test](https://www.anonymflow.com/en/tools/dns-leak-test) in your browser. The public IP and exit country it shows should be the node's, not yours, and the DNS resolvers it lists should not belong to your local ISP. If they do, switch the client to TUN mode or enable its DNS settings, then test again.
+
 ---
 
 ## 📱 Client Setup Guides
