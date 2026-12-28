@@ -26,7 +26,7 @@
 |------|----------|-----------|
 | **Clash YAML** | [`https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/clash.yaml`](https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/clash.yaml) | Clash Verge Rev |
 | **Sing-box JSON** | [`https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/sing-box.json`](https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/sing-box.json) | Sing-box、NekoBox |
-| **Base64 列表** | [`https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/all`](https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/all) | v2rayN、v2rayNG |
+| **Base64 列表** | [`https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/all`](https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/all) | v2rayN、v2rayNG、Veil |
 
 > 💡 **使用建议：** 推荐使用 **Clash YAML**（搭配 Clash Verge Rev）或 **Sing-box JSON**。导入客户端后，请直接保持选择 **「Auto / 自动优选」** 节点分组，客户端会在你本地网络中实时并发测速并无感切换至最快可用节点。
 
@@ -38,9 +38,9 @@
 | 系统 | 推荐开源软件 | 官方开源与下载地址 |
 |------|-------------|-------------------|
 | **Windows** | Clash Verge Rev / v2rayN | [Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev/releases) / [v2rayN](https://github.com/2dust/v2rayN/releases) |
-| **macOS** | Clash Verge Rev | [Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev/releases) |
+| **macOS** | Clash Verge Rev / Veil | [Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev/releases) / [Veil](https://github.com/The-Veil-Foundation/veil-macos/releases) |
 | **Linux** | Clash Verge Rev | [Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev/releases) |
-| **Android** | v2rayNG / NekoBox | [v2rayNG](https://github.com/2dust/v2rayNG/releases) / [NekoBox](https://github.com/MatsuriDayo/NekoBoxForAndroid/releases) |
+| **Android** | v2rayNG / NekoBox / Veil | [v2rayNG](https://github.com/2dust/v2rayNG/releases) / [NekoBox](https://github.com/MatsuriDayo/NekoBoxForAndroid/releases) / [Veil](https://github.com/The-Veil-Foundation/veil-android/releases) |
 | **iOS** | | |
 
 ### 第三步：粘贴使用
@@ -61,7 +61,7 @@
 |------|---------------------------|------------|
 | **Clash YAML** | [`https://cdn.jsdelivr.net/gh/awesome-vpn/awesome-vpn@master/clash.yaml`](https://cdn.jsdelivr.net/gh/awesome-vpn/awesome-vpn@master/clash.yaml) | Clash Verge Rev |
 | **Sing-box JSON** | [`https://cdn.jsdelivr.net/gh/awesome-vpn/awesome-vpn@master/sing-box.json`](https://cdn.jsdelivr.net/gh/awesome-vpn/awesome-vpn@master/sing-box.json) | Sing-box, NekoBox |
-| **通用 Base64** | [`https://cdn.jsdelivr.net/gh/awesome-vpn/awesome-vpn@master/all`](https://cdn.jsdelivr.net/gh/awesome-vpn/awesome-vpn@master/all) | v2rayN, v2rayNG |
+| **通用 Base64** | [`https://cdn.jsdelivr.net/gh/awesome-vpn/awesome-vpn@master/all`](https://cdn.jsdelivr.net/gh/awesome-vpn/awesome-vpn@master/all) | v2rayN, v2rayNG, Veil |
 
 ---
 
@@ -89,7 +89,7 @@
 |------------------|-----------|
 | Clash Verge Rev | **Clash YAML** |
 | Sing-box、NekoBox | **Sing-box JSON** |
-| v2rayN、v2rayNG | **Base64 列表** |
+| v2rayN、v2rayNG、Veil | **Base64 列表** |
 
 ---
 

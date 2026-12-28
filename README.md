@@ -26,7 +26,7 @@ Right-click the link → "Copy link address":
 |--------|-------------------|----------|
 | **Clash YAML** | [`https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/clash.yaml`](https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/clash.yaml) | Clash Verge Rev |
 | **Sing-box JSON** | [`https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/sing-box.json`](https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/sing-box.json) | Sing-box, NekoBox |
-| **Base64 List** | [`https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/all`](https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/all) | v2rayN, v2rayNG |
+| **Base64 List** | [`https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/all`](https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/all) | v2rayN, v2rayNG, Veil |
 
 > 💡 **Tip:** We recommend **Clash YAML** (with Clash Verge Rev) or **Sing-box JSON**. After importing, simply select the **"Auto"** group to let your client automatically route through the lowest-latency responsive node in your local network.
 
@@ -38,9 +38,9 @@ Right-click the link → "Copy link address":
 | Platform | Recommended Client | Official Download & Repo |
 |----------|-------------------|--------------------------|
 | **Windows** | Clash Verge Rev / v2rayN | [Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev/releases) / [v2rayN](https://github.com/2dust/v2rayN/releases) |
-| **macOS** | Clash Verge Rev | [Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev/releases) |
+| **macOS** | Clash Verge Rev / Veil | [Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev/releases) / [Veil](https://github.com/The-Veil-Foundation/veil-macos/releases) |
 | **Linux** | Clash Verge Rev | [Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev/releases) |
-| **Android** | v2rayNG / NekoBox | [v2rayNG](https://github.com/2dust/v2rayNG/releases) / [NekoBox](https://github.com/MatsuriDayo/NekoBoxForAndroid/releases) |
+| **Android** | v2rayNG / NekoBox / Veil | [v2rayNG](https://github.com/2dust/v2rayNG/releases) / [NekoBox](https://github.com/MatsuriDayo/NekoBoxForAndroid/releases) / [Veil](https://github.com/The-Veil-Foundation/veil-android/releases) |
 | **iOS** | | |
 
 ### Step 3: Paste and connect
@@ -61,7 +61,7 @@ If GitHub is slow or inaccessible in your region, use the official jsDelivr CDN 
 |--------|----------------------------------|----------|
 | **Clash YAML** | [`https://cdn.jsdelivr.net/gh/awesome-vpn/awesome-vpn@master/clash.yaml`](https://cdn.jsdelivr.net/gh/awesome-vpn/awesome-vpn@master/clash.yaml) | Clash Verge Rev |
 | **Sing-box JSON** | [`https://cdn.jsdelivr.net/gh/awesome-vpn/awesome-vpn@master/sing-box.json`](https://cdn.jsdelivr.net/gh/awesome-vpn/awesome-vpn@master/sing-box.json) | Sing-box, NekoBox |
-| **Base64 List** | [`https://cdn.jsdelivr.net/gh/awesome-vpn/awesome-vpn@master/all`](https://cdn.jsdelivr.net/gh/awesome-vpn/awesome-vpn@master/all) | v2rayN, v2rayNG |
+| **Base64 List** | [`https://cdn.jsdelivr.net/gh/awesome-vpn/awesome-vpn@master/all`](https://cdn.jsdelivr.net/gh/awesome-vpn/awesome-vpn@master/all) | v2rayN, v2rayNG, Veil |
 
 ---
 
@@ -89,7 +89,7 @@ Possible reasons:
 |-------------------|-----------------|
 | Clash Verge Rev | **Clash YAML** |
 | Sing-box, NekoBox | **Sing-box JSON** |
-| v2rayN, v2rayNG | **Base64 List** |
+| v2rayN, v2rayNG, Veil | **Base64 List** |
 
 ---
 
