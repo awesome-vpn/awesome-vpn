@@ -38,7 +38,7 @@
 | 系统 | 推荐开源软件 | 官方开源与下载地址 |
 |------|-------------|-------------------|
 | **Windows** | Clash Verge Rev / v2rayN | [Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev/releases) / [v2rayN](https://github.com/2dust/v2rayN/releases) |
-| **macOS** | Clash Verge Rev | [Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev/releases) |
+| **macOS** | Clash Verge Rev / Pax Connect | [Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev/releases) / [Pax Connect](https://github.com/Moore-developers/pax-connect-app/releases) |
 | **Linux** | Clash Verge Rev | [Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev/releases) |
 | **Android** | v2rayNG / NekoBox | [v2rayNG](https://github.com/2dust/v2rayNG/releases) / [NekoBox](https://github.com/MatsuriDayo/NekoBoxForAndroid/releases) |
 | **iOS** | | |
